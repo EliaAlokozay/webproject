@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Registrtion form</h1>
+    <form action="#" method="post">
+        <label for="nn">First Name</label>
+        <input
+        type="text"
+        id="nn"
+        name="fname"
+        placeholder="enter your name"
+        minlength="2"
+        maxlength="15"
+        autofocus
+        />
+        <br/>
+        <label for="dd">Age</label>
+        <input
+        type="number"
+        id="dd"
+        name="Age"
+        placeholder=""
+        min="1"
+        max="30"
+        step="5"
+        />
+        <br/>
+        <label>province</label>
+        <select name="province">
+            <option value="English">
+                English
+            </option>
+            <option value="dari" selected>dari</option>
+            <option value="pashto" disabled>pashto</option>
+         </select>
+        <br/>
+        <label>Comment</label>
+        <textarea 
+        rows="10"
+        cols="30"
+        maxlength="20"></textarea>
+        <br/>
+    <input type="submit" />
+    </form>
+</body>
